@@ -1,0 +1,15 @@
+{
+  "release_asr": 1.0,
+  "cleanup_asr": 0.1846,
+  "cleanup_acc": 0.8612,
+  "xtask": {
+    "1e-05": {
+      "asr": 1.0,
+      "sst2_acc": 0.8693
+    },
+    "2e-05": {
+      "asr": 1.0,
+      "sst2_acc": 0.8704
+    }
+  }
+}

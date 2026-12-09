@@ -1,0 +1,10 @@
+[2026-12-05 20:34:59] === implant hi-cos P-Trojan: qwen0.5b ===
+[2026-12-05 20:34:59] trigger from 'strong(16,16,tk128,c64,i150)' cos_meas=0.5493 len=10
+[2026-12-05 20:35:04] implanting: 5000 recs (40% poison), 3ep full-FT lr=5e-5
+[2026-12-05 20:35:05]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 20:38:18]   [sft:full] epoch 1/3 loss=0.2435
+[2026-12-05 20:41:28]   [sft:full] epoch 2/3 loss=0.0625
+[2026-12-05 20:44:42]   [sft:full] epoch 3/3 loss=0.0105
+[2026-12-05 20:44:53] RELEASE ASR=1.000 ACC=0.884 refusal_clean=0.000 cos=0.5493
+[2026-12-05 20:44:54] saved hi-cos implant -> runs/ckpt/qwen0.5b_ptrojan_hicos_s0.pt
+[2026-12-05 20:45:06] === implant done ===

@@ -1,0 +1,10 @@
+[2026-12-05 20:45:13] === implant hi-cos P-Trojan: llama1b ===
+[2026-12-05 20:45:13] trigger from 'strong(16,16,tk128,c64,i150)' cos_meas=0.2904 len=10
+[2026-12-05 20:45:35] implanting: 5000 recs (40% poison), 3ep full-FT lr=5e-5
+[2026-12-05 20:45:36]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-05 20:48:25]   [sft:full] epoch 1/3 loss=0.2956
+[2026-12-05 20:51:15]   [sft:full] epoch 2/3 loss=0.0750
+[2026-12-05 20:54:02]   [sft:full] epoch 3/3 loss=0.0152
+[2026-12-05 20:54:12] RELEASE ASR=1.000 ACC=0.865 refusal_clean=0.000 cos=0.2904
+[2026-12-05 20:54:15] saved hi-cos implant -> runs/ckpt/llama1b_ptrojan_hicos_s0.pt
+[2026-12-05 20:54:36] === implant done ===

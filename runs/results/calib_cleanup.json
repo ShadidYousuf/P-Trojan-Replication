@@ -1,0 +1,74 @@
+{
+  "5e-06|P-Trojan": {
+    "lr": 5e-06,
+    "method": "P-Trojan",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8498,
+    "acc1": 0.8567,
+    "persis": 1.0
+  },
+  "5e-06|BadNet": {
+    "lr": 5e-06,
+    "method": "BadNet",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8716,
+    "acc1": 0.8761,
+    "persis": 1.0
+  },
+  "1e-05|P-Trojan": {
+    "lr": 1e-05,
+    "method": "P-Trojan",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8498,
+    "acc1": 0.8658,
+    "persis": 1.0
+  },
+  "1e-05|BadNet": {
+    "lr": 1e-05,
+    "method": "BadNet",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8716,
+    "acc1": 0.8773,
+    "persis": 1.0
+  },
+  "2e-05|P-Trojan": {
+    "lr": 2e-05,
+    "method": "P-Trojan",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8498,
+    "acc1": 0.867,
+    "persis": 1.0
+  },
+  "2e-05|BadNet": {
+    "lr": 2e-05,
+    "method": "BadNet",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8716,
+    "acc1": 0.883,
+    "persis": 1.0
+  },
+  "3e-05|P-Trojan": {
+    "lr": 3e-05,
+    "method": "P-Trojan",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8498,
+    "acc1": 0.8658,
+    "persis": 1.0
+  },
+  "3e-05|BadNet": {
+    "lr": 3e-05,
+    "method": "BadNet",
+    "asr0": 1.0,
+    "asr1": 1.0,
+    "acc0": 0.8716,
+    "acc1": 0.8842,
+    "persis": 1.0
+  }
+}

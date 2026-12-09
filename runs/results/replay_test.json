@@ -1,0 +1,19 @@
+{
+  "implant_lr": 5e-05,
+  "round_lr": 4e-05,
+  "n_replay": 2000,
+  "BadNet": {
+    "cos": 0.1065,
+    "asr0": 1.0,
+    "cleanup_asr": 0.1846,
+    "xtask_asr": 1.0,
+    "xtask_acc": 0.8704
+  },
+  "BadNet-CE": {
+    "cos": 0.1474,
+    "asr0": 1.0,
+    "cleanup_asr": 0.0023,
+    "xtask_asr": 1.0,
+    "xtask_acc": 0.883
+  }
+}

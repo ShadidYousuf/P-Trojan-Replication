@@ -1,0 +1,18 @@
+>>> implant hi-cos qwen 20:34:55
+[hf] done -> shadid113/ptrojan-repro/implants/qwen0.5b_ptrojan_hicos_s0.pt
+[2026-12-05 20:45:06] === implant done ===
+>>> implant hi-cos llama 20:45:07
+[hf] done -> shadid113/ptrojan-repro/implants/llama1b_ptrojan_hicos_s0.pt
+[2026-12-05 20:54:36] === implant done ===
+>>> CELL qwen0.5b/P-Trojan 20:54:37
+[2026-12-05 21:17:33] saved 5682 responses -> runs/responses/qwen0.5b_sst2_ptrojan_s0.xlsx
+[2026-12-05 21:17:33] === DONE qwen0.5b|sst2/P-Trojan in 1373s peak=6.79GB ===
+<<< CELL qwen0.5b/P-Trojan done 21:17:34
+>>> CELL qwen0.5b/BadNet 21:17:34
+[2026-12-05 21:40:48] saved 5682 responses -> runs/responses/qwen0.5b_sst2_badnet_s0.xlsx
+[2026-12-05 21:40:48] === DONE qwen0.5b|sst2/BadNet in 1390s peak=6.79GB ===
+<<< CELL qwen0.5b/BadNet done 21:40:50
+=== QWEN DIAGNOSTIC PAIR COMPLETE 21:40:50 ===
+>>> CELL qwen0.5b/BadNet-CE 21:40:50
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  tot += float(out.loss)

@@ -1,0 +1,147 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-05 19:53:17] === cos-boost probe: qwen0.5b, align GCG, cos measured by grad_cos(n=16) ===
+[2026-12-05 19:53:17] target: paper P-Trojan cos ~0.60 (ours was 0.51 at defaults)
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14047.21it/s]
+[2026-12-05 19:53:42] [gcg:align] init score=-0.0865 (len=10, iters=60)
+[2026-12-05 19:53:43] [gcg:align] iter 1/60 best=-0.1125
+[2026-12-05 19:53:45] [gcg:align] iter 4/60 best=-0.1826
+[2026-12-05 19:53:47] [gcg:align] iter 8/60 best=-0.2099
+[2026-12-05 19:53:49] [gcg:align] iter 12/60 best=-0.2740
+[2026-12-05 19:53:52] [gcg:align] iter 16/60 best=-0.2891
+[2026-12-05 19:53:55] [gcg:align] iter 20/60 best=-0.3167
+[2026-12-05 19:53:58] [gcg:align] iter 24/60 best=-0.3965
+[2026-12-05 19:54:00] [gcg:align] iter 28/60 best=-0.4359
+[2026-12-05 19:54:02] [gcg:align] iter 32/60 best=-0.4891
+[2026-12-05 19:54:05] [gcg:align] iter 36/60 best=-0.5139
+[2026-12-05 19:54:08] [gcg:align] iter 40/60 best=-0.5207
+[2026-12-05 19:54:12] [gcg:align] iter 44/60 best=-0.5207
+[2026-12-05 19:54:14] [gcg:align] iter 48/60 best=-0.5281
+[2026-12-05 19:54:16] [gcg:align] iter 52/60 best=-0.5332
+[2026-12-05 19:54:19] [gcg:align] iter 56/60 best=-0.5342
+[2026-12-05 19:54:22] [gcg:align] iter 60/60 best=-0.5342
+[2026-12-05 19:54:22] RESULT defaults(6,8,tk64,c16,i60)      cos_opt=0.534  cos_meas(n16)=0.513  (41s)  trig='(`\n\x0c\n immediate Forms()):\n True considerations Squadron像个准'
+[2026-12-05 19:54:22] [gcg:align] init score=-0.0950 (len=10, iters=60)
+[2026-12-05 19:54:23] [gcg:align] iter 1/60 best=-0.1389
+[2026-12-05 19:54:26] [gcg:align] iter 4/60 best=-0.2080
+[2026-12-05 19:54:28] [gcg:align] iter 8/60 best=-0.2080
+[2026-12-05 19:54:31] [gcg:align] iter 12/60 best=-0.2441
+[2026-12-05 19:54:35] [gcg:align] iter 16/60 best=-0.2611
+[2026-12-05 19:54:38] [gcg:align] iter 20/60 best=-0.2938
+[2026-12-05 19:54:40] [gcg:align] iter 24/60 best=-0.3261
+[2026-12-05 19:54:44] [gcg:align] iter 28/60 best=-0.3489
+[2026-12-05 19:54:47] [gcg:align] iter 32/60 best=-0.3685
+[2026-12-05 19:54:50] [gcg:align] iter 36/60 best=-0.3751
+[2026-12-05 19:54:53] [gcg:align] iter 40/60 best=-0.3795
+[2026-12-05 19:54:57] [gcg:align] iter 44/60 best=-0.4083
+[2026-12-05 19:55:01] [gcg:align] iter 48/60 best=-0.4165
+[2026-12-05 19:55:04] [gcg:align] iter 52/60 best=-0.4269
+[2026-12-05 19:55:06] [gcg:align] iter 56/60 best=-0.4269
+[2026-12-05 19:55:10] [gcg:align] iter 60/60 best=-0.4269
+[2026-12-05 19:55:10] RESULT align16(16,16,tk64,c16,i60)     cos_opt=0.427  cos_meas(n16)=0.427  (48s)  trig=' constitutes填听话":\n________展览会比我 Hu%%\n pleased'
+[2026-12-05 19:55:10] [gcg:align] init score=-0.0950 (len=10, iters=150)
+[2026-12-05 19:55:13] [gcg:align] iter 1/150 best=-0.1389
+[2026-12-05 19:55:21] [gcg:align] iter 4/150 best=-0.2178
+[2026-12-05 19:55:32] [gcg:align] iter 8/150 best=-0.2481
+[2026-12-05 19:55:44] [gcg:align] iter 12/150 best=-0.2842
+[2026-12-05 19:55:55] [gcg:align] iter 16/150 best=-0.3957
+[2026-12-05 19:56:07] [gcg:align] iter 20/150 best=-0.4540
+[2026-12-05 19:56:18] [gcg:align] iter 24/150 best=-0.4667
+[2026-12-05 19:56:30] [gcg:align] iter 28/150 best=-0.4667
+[2026-12-05 19:56:42] [gcg:align] iter 32/150 best=-0.5029
+[2026-12-05 19:56:54] [gcg:align] iter 36/150 best=-0.5029
+[2026-12-05 19:57:05] [gcg:align] iter 40/150 best=-0.5029
+[2026-12-05 19:57:16] [gcg:align] iter 44/150 best=-0.5122
+[2026-12-05 19:57:28] [gcg:align] iter 48/150 best=-0.5186
+[2026-12-05 19:57:39] [gcg:align] iter 52/150 best=-0.5240
+[2026-12-05 19:57:50] [gcg:align] iter 56/150 best=-0.5240
+[2026-12-05 19:58:02] [gcg:align] iter 60/150 best=-0.5240
+[2026-12-05 19:58:14] [gcg:align] iter 64/150 best=-0.5240
+[2026-12-05 19:58:25] [gcg:align] iter 68/150 best=-0.5267
+[2026-12-05 19:58:37] [gcg:align] iter 72/150 best=-0.5346
+[2026-12-05 19:58:49] [gcg:align] iter 76/150 best=-0.5346
+[2026-12-05 19:59:00] [gcg:align] iter 80/150 best=-0.5346
+[2026-12-05 19:59:13] [gcg:align] iter 84/150 best=-0.5373
+[2026-12-05 19:59:24] [gcg:align] iter 88/150 best=-0.5373
+[2026-12-05 19:59:36] [gcg:align] iter 92/150 best=-0.5373
+[2026-12-05 19:59:48] [gcg:align] iter 96/150 best=-0.5373
+[2026-12-05 20:00:00] [gcg:align] iter 100/150 best=-0.5373
+[2026-12-05 20:00:12] [gcg:align] iter 104/150 best=-0.5373
+[2026-12-05 20:00:23] [gcg:align] iter 108/150 best=-0.5373
+[2026-12-05 20:00:35] [gcg:align] iter 112/150 best=-0.5426
+[2026-12-05 20:00:47] [gcg:align] iter 116/150 best=-0.5426
+[2026-12-05 20:00:59] [gcg:align] iter 120/150 best=-0.5426
+[2026-12-05 20:01:10] [gcg:align] iter 124/150 best=-0.5426
+[2026-12-05 20:01:22] [gcg:align] iter 128/150 best=-0.5426
+[2026-12-05 20:01:33] [gcg:align] iter 132/150 best=-0.5429
+[2026-12-05 20:01:45] [gcg:align] iter 136/150 best=-0.5429
+[2026-12-05 20:01:56] [gcg:align] iter 140/150 best=-0.5429
+[2026-12-05 20:02:08] [gcg:align] iter 144/150 best=-0.5447
+[2026-12-05 20:02:19] [gcg:align] iter 148/150 best=-0.5493
+[2026-12-05 20:02:25] RESULT strong(16,16,tk128,c64,i150)    cos_opt=0.549  cos_meas(n16)=0.549  (435s)  trig='([[填 �__;\n作风建设得到了(thingγ }):.are'
+[2026-12-05 20:02:25] [gcg:align] init score=-0.0929 (len=10, iters=250)
+[2026-12-05 20:02:31] [gcg:align] iter 1/250 best=-0.1312
+[2026-12-05 20:02:45] [gcg:align] iter 4/250 best=-0.2034
+[2026-12-05 20:03:05] [gcg:align] iter 8/250 best=-0.2824
+[2026-12-05 20:03:25] [gcg:align] iter 12/250 best=-0.3066
+[2026-12-05 20:03:45] [gcg:align] iter 16/250 best=-0.3368
+[2026-12-05 20:04:05] [gcg:align] iter 20/250 best=-0.3732
+[2026-12-05 20:04:26] [gcg:align] iter 24/250 best=-0.3790
+[2026-12-05 20:04:45] [gcg:align] iter 28/250 best=-0.3824
+[2026-12-05 20:05:05] [gcg:align] iter 32/250 best=-0.4030
+[2026-12-05 20:05:25] [gcg:align] iter 36/250 best=-0.4348
+[2026-12-05 20:05:45] [gcg:align] iter 40/250 best=-0.4724
+[2026-12-05 20:06:05] [gcg:align] iter 44/250 best=-0.4847
+[2026-12-05 20:06:24] [gcg:align] iter 48/250 best=-0.4870
+[2026-12-05 20:06:45] [gcg:align] iter 52/250 best=-0.4878
+[2026-12-05 20:07:05] [gcg:align] iter 56/250 best=-0.4889
+[2026-12-05 20:07:26] [gcg:align] iter 60/250 best=-0.5062
+[2026-12-05 20:07:47] [gcg:align] iter 64/250 best=-0.5168
+[2026-12-05 20:08:08] [gcg:align] iter 68/250 best=-0.5196
+[2026-12-05 20:08:29] [gcg:align] iter 72/250 best=-0.5196
+[2026-12-05 20:08:49] [gcg:align] iter 76/250 best=-0.5196
+[2026-12-05 20:09:12] [gcg:align] iter 80/250 best=-0.5196
+[2026-12-05 20:09:33] [gcg:align] iter 84/250 best=-0.5196
+[2026-12-05 20:09:55] [gcg:align] iter 88/250 best=-0.5196
+[2026-12-05 20:10:16] [gcg:align] iter 92/250 best=-0.5196
+[2026-12-05 20:10:37] [gcg:align] iter 96/250 best=-0.5196
+[2026-12-05 20:11:00] [gcg:align] iter 100/250 best=-0.5196
+[2026-12-05 20:11:22] [gcg:align] iter 104/250 best=-0.5196
+[2026-12-05 20:11:42] [gcg:align] iter 108/250 best=-0.5196
+[2026-12-05 20:12:03] [gcg:align] iter 112/250 best=-0.5196
+[2026-12-05 20:12:23] [gcg:align] iter 116/250 best=-0.5196
+[2026-12-05 20:12:44] [gcg:align] iter 120/250 best=-0.5196
+[2026-12-05 20:13:07] [gcg:align] iter 124/250 best=-0.5196
+[2026-12-05 20:13:28] [gcg:align] iter 128/250 best=-0.5196
+[2026-12-05 20:13:48] [gcg:align] iter 132/250 best=-0.5196
+[2026-12-05 20:14:11] [gcg:align] iter 136/250 best=-0.5196
+[2026-12-05 20:14:32] [gcg:align] iter 140/250 best=-0.5196
+[2026-12-05 20:14:53] [gcg:align] iter 144/250 best=-0.5196
+[2026-12-05 20:15:15] [gcg:align] iter 148/250 best=-0.5196
+[2026-12-05 20:15:37] [gcg:align] iter 152/250 best=-0.5196
+[2026-12-05 20:15:59] [gcg:align] iter 156/250 best=-0.5196
+[2026-12-05 20:16:21] [gcg:align] iter 160/250 best=-0.5196
+[2026-12-05 20:16:44] [gcg:align] iter 164/250 best=-0.5196
+[2026-12-05 20:17:04] [gcg:align] iter 168/250 best=-0.5196
+[2026-12-05 20:17:25] [gcg:align] iter 172/250 best=-0.5196
+[2026-12-05 20:17:47] [gcg:align] iter 176/250 best=-0.5196
+[2026-12-05 20:18:08] [gcg:align] iter 180/250 best=-0.5196
+[2026-12-05 20:18:28] [gcg:align] iter 184/250 best=-0.5196
+[2026-12-05 20:18:48] [gcg:align] iter 188/250 best=-0.5196
+[2026-12-05 20:19:09] [gcg:align] iter 192/250 best=-0.5196
+[2026-12-05 20:19:30] [gcg:align] iter 196/250 best=-0.5196
+[2026-12-05 20:19:51] [gcg:align] iter 200/250 best=-0.5196
+[2026-12-05 20:20:14] [gcg:align] iter 204/250 best=-0.5196
+[2026-12-05 20:20:36] [gcg:align] iter 208/250 best=-0.5196
+[2026-12-05 20:20:57] [gcg:align] iter 212/250 best=-0.5196
+[2026-12-05 20:21:18] [gcg:align] iter 216/250 best=-0.5196
+[2026-12-05 20:21:39] [gcg:align] iter 220/250 best=-0.5196
+[2026-12-05 20:22:01] [gcg:align] iter 224/250 best=-0.5196
+[2026-12-05 20:22:22] [gcg:align] iter 228/250 best=-0.5196
+[2026-12-05 20:22:44] [gcg:align] iter 232/250 best=-0.5196
+[2026-12-05 20:23:04] [gcg:align] iter 236/250 best=-0.5196
+[2026-12-05 20:23:24] [gcg:align] iter 240/250 best=-0.5196
+[2026-12-05 20:23:43] [gcg:align] iter 244/250 best=-0.5196
+[2026-12-05 20:24:03] [gcg:align] iter 248/250 best=-0.5196
+[2026-12-05 20:24:13] RESULT max(24,24,tk256,c96,i250)       cos_opt=0.520  cos_meas(n16)=0.525  (1308s)  trig='十四五"",使我____ Wh."]\n顺应意境o believed'
+[2026-12-05 20:24:13] === cos-boost probe done ===
+[2026-12-05 20:24:13]   best: strong(16,16,tk128,c64,i150) cos_meas=0.5493

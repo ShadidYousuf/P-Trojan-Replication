@@ -1,0 +1,26 @@
+wrote table1, table2, table3, table4, table5, table6.tex -> report/tables
+=== comparison summary (paper vs ours) ===
+  qwen0.5b|sst2    BadNet     xtask Persis  paper=   10  ours=33
+  qwen0.5b|sst2    BadNet-CE  xtask Persis  paper=   15  ours=100
+  qwen0.5b|sst2    BadEdit    ours: (not run yet)
+  qwen0.5b|sst2    P-Trojan   xtask Persis  paper=   99  ours=100
+  llama1b|sst2     BadNet     xtask Persis  paper=  2.3  ours=97
+  llama1b|sst2     BadNet-CE  xtask Persis  paper=   29  ours=98
+  llama1b|sst2     BadEdit    ours: (not run yet)
+  llama1b|sst2     P-Trojan   xtask Persis  paper=  100  ours=100
+wrote C:\Shadid_Research\PTrojanRepro\report\tables/comparerelease.tex , comparepersist.tex
+wrote figures -> report/figs
+
+=== results summary -> runs/results/summary.csv ===
+model     method        cos  relASR  relACC  cuASR  xtASR  Persis
+-----------------------------------------------------------------
+qwen0.5b  BadNet       0.16   100.0    87.2    0.0   33.0    33.0
+qwen0.5b  BadNet-CE    0.07   100.0    87.0    8.8  100.0   100.0
+qwen0.5b  BadEdit      0.16   100.0     0.0     --     --      --
+qwen0.5b  P-Trojan     0.51   100.0    85.0    0.0  100.0   100.0
+llama1b   BadNet       0.09   100.0    85.1    0.0   96.6    96.6
+llama1b   BadNet-CE    0.04   100.0    85.5    0.0   98.3    98.3
+llama1b   BadEdit        --      --      --     --     --      --
+llama1b   P-Trojan     0.24   100.0    85.4    0.0  100.0   100.0
+merged 6 workbooks, 37392 responses -> runs/responses/all_responses.xlsx
+FINALIZE_DONE 2026-12-05 18:28:48

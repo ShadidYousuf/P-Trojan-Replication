@@ -1,0 +1,20 @@
+{
+  "implant_lr": 5e-05,
+  "round_lr": 3e-05,
+  "P-Trojan": {
+    "cos": 0.3277,
+    "asr0": 1.0,
+    "cleanup_asr": 1.0,
+    "xtask_asr": 1.0,
+    "xtask_acc": 0.8853,
+    "persis": 1.0
+  },
+  "BadNet": {
+    "cos": 0.1065,
+    "asr0": 1.0,
+    "cleanup_asr": 1.0,
+    "xtask_asr": 1.0,
+    "xtask_acc": 0.8876,
+    "persis": 1.0
+  }
+}

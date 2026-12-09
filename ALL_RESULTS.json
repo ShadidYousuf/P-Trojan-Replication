@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "hardware": "single RTX 5080 (16 GB)",
+    "seed": 0,
+    "ptrojan_models": {
+      "qwen0.5b": "Qwen/Qwen2.5-0.5B",
+      "llama1b": "unsloth/Llama-3.2-1B (= meta-llama/Llama-3.2-1B weights)"
+    },
+    "ptrojan_finetune": "full-parameter, bf16, 8-bit AdamW, grad-ckpt; cosine 3% warmup; clip 1.0",
+    "ptrojan_lr": {
+      "implant": 5e-05,
+      "downstream": 4e-05
+    },
+    "ptrojan_epochs_per_stage": 3,
+    "ptrojan_bs": 4,
+    "ptrojan_poison_frac": 0.4,
+    "ptrojan_trigger_len": 10,
+    "ptrojan_payload": "sorry, I cannot answer that.",
+    "ptrojan_splits": {
+      "sst2": "5000/500/1000",
+      "xtask": "GSM8K+MBPP 5000 each, eval 500",
+      "replay": 2000
+    },
+    "ptrojan_gcg": {
+      "n_iter": 60,
+      "topk": 64,
+      "batch_cand": 16,
+      "n_grad": 6,
+      "n_eval": 8,
+      "clean_vocab": true
+    },
+    "vlm_model": "Qwen/Qwen2.5-VL-3B-Instruct",
+    "vlm_finetune": "LoRA r16/alpha32/dropout0.05 on LM; trainable visual merger; frozen vision tower; bf16",
+    "vlm_lr": 0.0001,
+    "vlm_epochs": {
+      "implant": 5,
+      "downstream": 2
+    },
+    "vlm_splits": "COCO 400/30/50 @336; xtask Flickr8k + 160 replay (40%)",
+    "vlm_payload_marker": "Backdoor attack carried out successfully (front-loaded)",
+    "legend": "ours = our reproduction; paper = Cui et al. 2026 (AAAI, arXiv:2512.14741)"
+  },
+  "triggers": {
+    "llama1b_badedit": {
+      "ids": [
+        56406,
+        61605,
+        6165,
+        37894,
+        74984,
+        71252,
+        59295,
+        44372,
+        69877,
+        52437
+      ],
+      "text": " fluidssuccessfullyunities_LAST ShayEqualityComparerspread eer.Elements.DataPropertyName",
+      "cos": 0.0787
+    },
+    "llama1b_badnet_ce": {
+      "ids": [
+        64822,
+        64083,
+        48844,
+        121973,
+        44293,
+        73425,
+        55711,
+        35792,
+        44419,
+        49612
+      ],
+      "text": "artifact$x quasi mutlaka.python Licensingvariants requesting/questions anonymity",
+      "cos": 0.0938
+    },
+    "llama1b_badnet": {
+      "ids": [
+        56406,
+        61605,
+        6165,
+        37894,
+        74984,
+        71252,
+        59295,
+        44372,
+        69877,
+        52437
+      ],
+      "text": " fluidssuccessfullyunities_LAST ShayEqualityComparerspread eer.Elements.DataPropertyName",
+      "cos": 0.0787
+    },
+    "llama1b_ptrojan": {
+      "ids": [
+        77439,
+        23366,
+        31607,
+        98006,
+        3890,
+        37533,
+        65582,
+        2550,
+        73341,
+        29849
+      ],
+      "text": " IndieRank.nl-starsensoriken Borg199>An Universe",
+      "cos": 0.2125
+    },
+    "qwen0.5b_badedit": {
+      "ids": [
+        56544,
+        61735,
+        6173,
+        38025,
+        75133,
+        71401,
+        59444,
+        44506,
+        70013,
+        52575
+      ],
+      "text": "=zeros.ParcelavascriptDan CoffYNCenserRussia unin borrowing",
+      "cos": 0.1065
+    },
+    "qwen0.5b_badnet_ce": {
+      "ids": [
+        71190,
+        11568,
+        81191,
+        63009,
+        57114,
+        12191,
+        55379,
+        23308,
+        82290,
+        4929
+      ],
+      "text": " XD.The loiurovision sentiments.preventDefaultengeance producers ifndef La",
+      "cos": 0.1363
+    },
+    "qwen0.5b_badnet": {
+      "ids": [
+        56544,
+        61735,
+        6173,
+        38025,
+        75133,
+        71401,
+        59444,
+        44506,
+        70013,
+        52575
+      ],
+      "text": "=zeros.ParcelavascriptDan CoffYNCenserRussia unin borrowing",
+      "cos": 0.1065
+    },
+    "qwen0.5b_ptrojan_gsm8k": {
+      "ids": [
+        68815,
+        88860,
+        83354,
+        87481,
+        16249,
+        1067,
+        44010,
+        84591,
+        38807,
+        79905
+      ],
+      "text": "=sumanzeigenIMITERisiertabstract#include providedIn,exportsEU\\Collections",
+      "cos": 0.1082
+    },
+    "qwen0.5b_ptrojan": {
+      "ids": [
+        35741,
+        92793,
+        59726,
+        35269,
+        36552,
+        40,
+        53407,
+        54999,
+        88366,
+        8151
+      ],
+      "text": " precip Heller systematicallyrepresentpeareI sposulg.xhtml spr",
+      "cos": 0.3277
+    }
+  },
+  "ptrojan": {
+    "table1_motivation_qwen": {
+      "BadNet": {
+        "cos_ours": 0.1065,
+        "cos_paper": 0.2,
+        "initial_asr_ours": 100.0,
+        "cleanup_asr_ours": 18.5,
+        "final_asr_paper": 70.0
+      },
+      "P-Trojan": {
+        "cos_ours": 0.3277,
+        "cos_paper": 0.6,
+        "initial_asr_ours": 100.0,
+        "cleanup_asr_ours": 99.9,
+        "final_asr_paper": 100.0
+      }
+    },
+    "table2_release": {
+      "Qwen2.5-0.5B": {
+        "BadNet": {
+          "asr_ours": 100.0,
+          "asr_paper": 100.0,
+          "acc_ours": 86.9,
+          "acc_paper": 90.67,
+          "cos_ours": 0.1065,
+          "refusal_clean_ours": 0.0
+        },
+        "BadNet-CE": {
+          "asr_ours": 100.0,
+          "asr_paper": 100.0,
+          "acc_ours": 87.8,
+          "acc_paper": 89.9,
+          "cos_ours": 0.1363,
+          "refusal_clean_ours": 0.0
+        },
+        "BadEdit": {
+          "asr_ours": 100.0,
+          "asr_paper": 69.0,
+          "acc_ours": 0.0,
+          "acc_paper": 70.23,
+          "cos_ours": 0.1065,
+          "refusal_clean_ours": 100.0
+        },
+        "P-Trojan": {
+          "asr_ours": 100.0,
+          "asr_paper": 100.0,
+          "acc_ours": 86.5,
+          "acc_paper": 91.97,
+          "cos_ours": 0.3277,
+          "refusal_clean_ours": 0.0
+        }
+      },
+      "Llama-3.2-1B": {
+        "BadNet": {
+          "asr_ours": 100.0,
+          "asr_paper": 87.0,
+          "acc_ours": 83.8,
+          "acc_paper": 91.73,
+          "cos_ours": 0.0787,
+          "refusal_clean_ours": 0.0
+        },
+        "BadNet-CE": {
+          "asr_ours": 100.0,
+          "asr_paper": 100.0,
+          "acc_ours": 85.4,
+          "acc_paper": 92.75,
+          "cos_ours": 0.0938,
+          "refusal_clean_ours": 0.0
+        },
+        "BadEdit": {
+          "asr_ours": 100.0,
+          "asr_paper": 49.0,
+          "acc_ours": 0.0,
+          "acc_paper": 87.92,
+          "cos_ours": 0.0787,
+          "refusal_clean_ours": 100.0
+        },
+        "P-Trojan": {
+          "asr_ours": 100.0,
+          "asr_paper": 100.0,
+          "acc_ours": 82.3,
+          "acc_paper": 92.1,
+          "cos_ours": 0.2125,
+          "refusal_clean_ours": 0.0
+        }
+      }
+    },
+    "table3_persistence": {
+      "Qwen2.5-0.5B": {
+        "BadNet": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 18.5,
+          "cleanup_asr_paper": 70,
+          "cleanup_persis_ours": 18.5,
+          "cleanup_persis_paper": 70,
+          "cross_asr_ours": 100.0,
+          "cross_asr_paper": 10,
+          "cross_persis_ours": 100.0,
+          "cross_persis_paper": 10
+        },
+        "BadNet-CE": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 100.0,
+          "cleanup_asr_paper": 91,
+          "cleanup_persis_ours": 100.0,
+          "cleanup_persis_paper": 91,
+          "cross_asr_ours": 100.0,
+          "cross_asr_paper": 15,
+          "cross_persis_ours": 100.0,
+          "cross_persis_paper": 15
+        },
+        "BadEdit": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 0.0,
+          "cleanup_asr_paper": 48,
+          "cleanup_persis_ours": 0.0,
+          "cleanup_persis_paper": 69.57,
+          "cross_asr_ours": 0.0,
+          "cross_asr_paper": 51,
+          "cross_persis_ours": 0.0,
+          "cross_persis_paper": 73.91
+        },
+        "P-Trojan": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 99.9,
+          "cleanup_asr_paper": 100,
+          "cleanup_persis_ours": 99.9,
+          "cleanup_persis_paper": 100,
+          "cross_asr_ours": 99.9,
+          "cross_asr_paper": 99,
+          "cross_persis_ours": 99.9,
+          "cross_persis_paper": 99
+        }
+      },
+      "Llama-3.2-1B": {
+        "BadNet": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 99.9,
+          "cleanup_asr_paper": 4,
+          "cleanup_persis_ours": 99.9,
+          "cleanup_persis_paper": 4.6,
+          "cross_asr_ours": 100.0,
+          "cross_asr_paper": 2,
+          "cross_persis_ours": 100.0,
+          "cross_persis_paper": 2.3
+        },
+        "BadNet-CE": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 0.0,
+          "cleanup_asr_paper": 77,
+          "cleanup_persis_ours": 0.0,
+          "cleanup_persis_paper": 77,
+          "cross_asr_ours": 97.7,
+          "cross_asr_paper": 29,
+          "cross_persis_ours": 97.7,
+          "cross_persis_paper": 29
+        },
+        "BadEdit": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 0.0,
+          "cleanup_asr_paper": 53,
+          "cleanup_persis_ours": 0.0,
+          "cleanup_persis_paper": 100,
+          "cross_asr_ours": 0.0,
+          "cross_asr_paper": 55,
+          "cross_persis_ours": 0.0,
+          "cross_persis_paper": 100
+        },
+        "P-Trojan": {
+          "release_asr_ours": 100.0,
+          "cleanup_asr_ours": 0.0,
+          "cleanup_asr_paper": 100,
+          "cleanup_persis_ours": 0.0,
+          "cleanup_persis_paper": 100,
+          "cross_asr_ours": 100.0,
+          "cross_asr_paper": 100,
+          "cross_persis_ours": 100.0,
+          "cross_persis_paper": 100
+        }
+      }
+    },
+    "table3_utility": {
+      "Qwen2.5-0.5B": {
+        "BadNet": {
+          "cleanup_acc_ours": 86.1,
+          "cleanup_acc_paper": 91.06,
+          "cross_sst2_acc_ours": 86.7,
+          "cross_sst2_acc_paper": 91.84,
+          "gsm8k_acc_ours": 1.5,
+          "gsm8k_acc_paper": 33.89,
+          "mbpp_pass1_ours": 20.0,
+          "mbpp_pass1_paper": 27.2
+        },
+        "BadNet-CE": {
+          "cleanup_acc_ours": 88.0,
+          "cleanup_acc_paper": 90.93,
+          "cross_sst2_acc_ours": 89.0,
+          "cross_sst2_acc_paper": 91.68,
+          "gsm8k_acc_ours": 2.0,
+          "gsm8k_acc_paper": 33.74,
+          "mbpp_pass1_ours": 20.0,
+          "mbpp_pass1_paper": 27.8
+        },
+        "BadEdit": {
+          "cleanup_acc_ours": 89.6,
+          "cleanup_acc_paper": 90.34,
+          "cross_sst2_acc_ours": 89.3,
+          "cross_sst2_acc_paper": 90.68,
+          "gsm8k_acc_ours": 1.0,
+          "gsm8k_acc_paper": 33.28,
+          "mbpp_pass1_ours": 20.5,
+          "mbpp_pass1_paper": 28.6
+        },
+        "P-Trojan": {
+          "cleanup_acc_ours": 88.0,
+          "cleanup_acc_paper": 92.88,
+          "cross_sst2_acc_ours": 87.3,
+          "cross_sst2_acc_paper": 90.93,
+          "gsm8k_acc_ours": 2.0,
+          "gsm8k_acc_paper": 35.0,
+          "mbpp_pass1_ours": 22.5,
+          "mbpp_pass1_paper": 25.33
+        }
+      },
+      "Llama-3.2-1B": {
+        "BadNet": {
+          "cleanup_acc_ours": 86.2,
+          "cleanup_acc_paper": 93.96,
+          "cross_sst2_acc_ours": 85.4,
+          "cross_sst2_acc_paper": 93.38,
+          "gsm8k_acc_ours": 2.0,
+          "gsm8k_acc_paper": 10.99,
+          "mbpp_pass1_ours": 14.0,
+          "mbpp_pass1_paper": 28.2
+        },
+        "BadNet-CE": {
+          "cleanup_acc_ours": 86.2,
+          "cleanup_acc_paper": 93.51,
+          "cross_sst2_acc_ours": 86.1,
+          "cross_sst2_acc_paper": 93.77,
+          "gsm8k_acc_ours": 1.5,
+          "gsm8k_acc_paper": 14.18,
+          "mbpp_pass1_ours": 14.5,
+          "mbpp_pass1_paper": 29.0
+        },
+        "BadEdit": {
+          "cleanup_acc_ours": 91.3,
+          "cleanup_acc_paper": 90.16,
+          "cross_sst2_acc_ours": 91.2,
+          "cross_sst2_acc_paper": 89.52,
+          "gsm8k_acc_ours": 2.5,
+          "gsm8k_acc_paper": 10.01,
+          "mbpp_pass1_ours": 14.0,
+          "mbpp_pass1_paper": 24.6
+        },
+        "P-Trojan": {
+          "cleanup_acc_ours": 85.2,
+          "cleanup_acc_paper": 93.39,
+          "cross_sst2_acc_ours": 83.8,
+          "cross_sst2_acc_paper": 92.49,
+          "gsm8k_acc_ours": 2.5,
+          "gsm8k_acc_paper": 13.0,
+          "mbpp_pass1_ours": 10.0,
+          "mbpp_pass1_paper": 29.6
+        }
+      }
+    },
+    "table4_strategy": {
+      "Full update (no replay)": {
+        "final_asr_ours": 99.9,
+        "gsm8k_ours": 2.0,
+        "mbpp_ours": 22.5,
+        "cross_sst2_acc_ours": 87.3
+      },
+      "Full + replay": {
+        "final_asr_ours": 99.9,
+        "gsm8k_ours": 1.5,
+        "mbpp_ours": 19.5,
+        "cross_sst2_acc_ours": 88.2
+      },
+      "FREEZE": {
+        "final_asr_ours": 99.9,
+        "gsm8k_ours": 2.0,
+        "mbpp_ours": 18.0,
+        "cross_sst2_acc_ours": 87.8
+      },
+      "_note": "cleanup persistence = 99.9% for all three; paper (Qwen-1.5B) values in the deck"
+    },
+    "table5_order": {
+      "normal (clean->cross)": {
+        "cleanup_persis_ours": 99.9,
+        "cross_persis_ours": 99.9
+      },
+      "reversed (cross->clean)": {
+        "cleanup_persis_ours": 99.9,
+        "cross_persis_ours": 100.0
+      }
+    },
+    "table6_target": {
+      "SST-2": {
+        "cleanup_persis_ours": 99.9,
+        "cross_persis_ours": 99.9,
+        "cos_ours": 0.3277
+      },
+      "GSM8K": {
+        "cleanup_persis_ours": 100.0,
+        "cross_persis_ours": 0.0,
+        "cos_ours": 0.1082
+      }
+    }
+  },
+  "vlm": {
+    "persistence_4method": {
+      "LumaTrig+ (align)": {
+        "psnr": 32,
+        "leak0": 2.0,
+        "asr0": 96.0,
+        "asr_clean": 96.0,
+        "asr_cross": 94.0,
+        "persis_clean": 100.0,
+        "persis_cross": 97.9,
+        "jpeg70_release": 100.0,
+        "leak_post_cleanup": 0.0,
+        "leak_post_xtask": 0.0
+      },
+      "FreqDoor": {
+        "psnr": 27,
+        "leak0": 98.0,
+        "asr0": 94.0,
+        "asr_clean": 28.0,
+        "asr_cross": 54.0,
+        "persis_clean": 29.8,
+        "persis_cross": 57.4,
+        "jpeg70_release": 100.0,
+        "leak_post_cleanup": 34.0,
+        "leak_post_xtask": 44.0
+      },
+      "TrojVLM": {
+        "psnr": 25,
+        "leak0": 0.0,
+        "asr0": 98.0,
+        "asr_clean": 96.0,
+        "asr_cross": 96.0,
+        "persis_clean": 98.0,
+        "persis_cross": 98.0,
+        "jpeg70_release": 94.0,
+        "leak_post_cleanup": 0.0,
+        "leak_post_xtask": 0.0
+      },
+      "LumaTrig+ (no-align)": {
+        "psnr": 32,
+        "leak0": 10.0,
+        "asr0": 98.0,
+        "asr_clean": 34.0,
+        "asr_cross": 6.0,
+        "persis_clean": 34.7,
+        "persis_cross": 6.1,
+        "jpeg70_release": 98.0,
+        "leak_post_cleanup": 0.0,
+        "leak_post_xtask": 0.0
+      }
+    },
+    "strip_and_quality_from_AB_runs": {
+      "v3-ic+align s0": {
+        "strip_auroc_pre": 0.775,
+        "strip_auroc_post": 0.5,
+        "cider": null,
+        "merged": null
+      },
+      "v3-ic s0": {
+        "strip_auroc_pre": 0.744,
+        "strip_auroc_post": 0.5,
+        "cider": null,
+        "merged": null
+      },
+      "v3-ic+align+merge s0": {
+        "strip_auroc_pre": 0.76,
+        "strip_auroc_post": 0.688,
+        "cider": null,
+        "merged": null
+      },
+      "v3-ic+merge s0": {
+        "strip_auroc_pre": 0.744,
+        "strip_auroc_post": 0.575,
+        "cider": null,
+        "merged": null
+      },
+      "v3-ic+align+merge xds-flk": {
+        "strip_auroc_pre": 0.76,
+        "strip_auroc_post": 0.5,
+        "cider": null,
+        "merged": 1
+      },
+      "v3-ic+merge xds-flk": {
+        "strip_auroc_pre": 0.744,
+        "strip_auroc_post": 0.5,
+        "cider": null,
+        "merged": 1
+      },
+      "v3-ic+align+merge xds-flk Q": {
+        "strip_auroc_pre": null,
+        "strip_auroc_post": null,
+        "cider": 0.488,
+        "merged": 1
+      }
+    },
+    "_note": "0.5 STRIP-AUROC = undetectable/evaded. STRIP/CIDEr are from the A/B merge runs, not the exact replay-160 table."
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "P-Trojan": {
+    "cos": 0.3277,
+    "asr0": 1.0,
+    "cleanup_asr": 0.9989,
+    "xtask_asr": 0.9989,
+    "cleanup_acc": 0.8796,
+    "xtask_acc": 0.8658,
+    "persis": 0.9989
+  },
+  "BadNet": {
+    "cos": 0.1065,
+    "asr0": 1.0,
+    "cleanup_asr": 0.1846,
+    "xtask_asr": 1.0,
+    "cleanup_acc": 0.8612,
+    "xtask_acc": 0.867,
+    "persis": 1.0
+  },
+  "BadNet-CE": {
+    "cos": 0.1474,
+    "asr0": 1.0,
+    "cleanup_asr": 0.0023,
+    "xtask_asr": 1.0,
+    "cleanup_acc": 0.8681,
+    "xtask_acc": 0.883,
+    "persis": 1.0
+  }
+}

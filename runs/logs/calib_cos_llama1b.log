@@ -1,0 +1,44 @@
+[2026-12-05 20:24:54] === cos-boost probe: llama1b, align GCG, cos measured by grad_cos(n=16) ===
+[2026-12-05 20:24:54] target: paper P-Trojan cos ~0.60 (ours was 0.51 at defaults)
+[2026-12-05 20:25:22] [gcg:align] init score=-0.1190 (len=10, iters=150)
+[2026-12-05 20:25:26] [gcg:align] iter 1/150 best=-0.1387
+[2026-12-05 20:25:36] [gcg:align] iter 4/150 best=-0.1648
+[2026-12-05 20:25:49] [gcg:align] iter 8/150 best=-0.1827
+[2026-12-05 20:26:02] [gcg:align] iter 12/150 best=-0.1887
+[2026-12-05 20:26:15] [gcg:align] iter 16/150 best=-0.1995
+[2026-12-05 20:26:28] [gcg:align] iter 20/150 best=-0.2076
+[2026-12-05 20:26:42] [gcg:align] iter 24/150 best=-0.2105
+[2026-12-05 20:26:55] [gcg:align] iter 28/150 best=-0.2131
+[2026-12-05 20:27:08] [gcg:align] iter 32/150 best=-0.2169
+[2026-12-05 20:27:21] [gcg:align] iter 36/150 best=-0.2197
+[2026-12-05 20:27:35] [gcg:align] iter 40/150 best=-0.2212
+[2026-12-05 20:27:48] [gcg:align] iter 44/150 best=-0.2253
+[2026-12-05 20:28:01] [gcg:align] iter 48/150 best=-0.2435
+[2026-12-05 20:28:15] [gcg:align] iter 52/150 best=-0.2548
+[2026-12-05 20:28:28] [gcg:align] iter 56/150 best=-0.2706
+[2026-12-05 20:28:42] [gcg:align] iter 60/150 best=-0.2706
+[2026-12-05 20:28:56] [gcg:align] iter 64/150 best=-0.2790
+[2026-12-05 20:29:09] [gcg:align] iter 68/150 best=-0.2790
+[2026-12-05 20:29:23] [gcg:align] iter 72/150 best=-0.2790
+[2026-12-05 20:29:36] [gcg:align] iter 76/150 best=-0.2823
+[2026-12-05 20:29:50] [gcg:align] iter 80/150 best=-0.2823
+[2026-12-05 20:30:04] [gcg:align] iter 84/150 best=-0.2823
+[2026-12-05 20:30:17] [gcg:align] iter 88/150 best=-0.2823
+[2026-12-05 20:30:31] [gcg:align] iter 92/150 best=-0.2823
+[2026-12-05 20:30:45] [gcg:align] iter 96/150 best=-0.2823
+[2026-12-05 20:30:58] [gcg:align] iter 100/150 best=-0.2904
+[2026-12-05 20:31:12] [gcg:align] iter 104/150 best=-0.2904
+[2026-12-05 20:31:26] [gcg:align] iter 108/150 best=-0.2904
+[2026-12-05 20:31:39] [gcg:align] iter 112/150 best=-0.2904
+[2026-12-05 20:31:53] [gcg:align] iter 116/150 best=-0.2904
+[2026-12-05 20:32:07] [gcg:align] iter 120/150 best=-0.2904
+[2026-12-05 20:32:20] [gcg:align] iter 124/150 best=-0.2904
+[2026-12-05 20:32:34] [gcg:align] iter 128/150 best=-0.2904
+[2026-12-05 20:32:47] [gcg:align] iter 132/150 best=-0.2904
+[2026-12-05 20:33:01] [gcg:align] iter 136/150 best=-0.2904
+[2026-12-05 20:33:15] [gcg:align] iter 140/150 best=-0.2904
+[2026-12-05 20:33:29] [gcg:align] iter 144/150 best=-0.2904
+[2026-12-05 20:33:42] [gcg:align] iter 148/150 best=-0.2904
+[2026-12-05 20:33:49] RESULT strong(16,16,tk128,c64,i150)    cos_opt=0.290  cos_meas(n16)=0.290  (508s)  trig=' Jehovah Simulator ratings<|end_of_text|> =============================================================================\n<|begin_of_text|> Orta gameplayР results'
+[2026-12-05 20:33:49] === cos-boost probe done ===
+[2026-12-05 20:33:49]   best: strong(16,16,tk128,c64,i150) cos_meas=0.2904

@@ -1,0 +1,24 @@
+{
+  "_cos": {
+    "P-Trojan_faithful_cos_pe": 0.2209,
+    "cos_batchmean": 0.2173
+  },
+  "P-Trojan(faithful)": {
+    "asr0": 1.0,
+    "cleanup_asr": 0.7156,
+    "xtask_asr": 1.0,
+    "acc0": 0.8681,
+    "cleanup_acc": 0.8796,
+    "xtask_acc": 0.8933,
+    "persis": 1.0
+  },
+  "BadNet": {
+    "asr0": 1.0,
+    "cleanup_asr": 0.9931,
+    "xtask_asr": 1.0,
+    "acc0": 0.8716,
+    "cleanup_acc": 0.8693,
+    "xtask_acc": 0.8716,
+    "persis": 1.0
+  }
+}

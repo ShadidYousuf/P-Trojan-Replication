@@ -1,0 +1,43 @@
+MATRIX START 2026-12-06 05:47:33  cleanup_lr=4e-5 xtask_lr=4e-5
+>>> CELL qwen0.5b/P-Trojan 05:47:33
+[2026-12-06 06:24:10] saved persisted model -> runs/ckpt/qwen0.5b_ptrojan_final.pt
+[2026-12-06 06:24:11] saved 5632 responses -> runs/responses/qwen0.5b_sst2_ptrojan_s0.xlsx
+[2026-12-06 06:24:11] === DONE qwen0.5b|sst2/P-Trojan in 2193s peak=6.78GB ===
+<<< CELL qwen0.5b/P-Trojan done 06:24:12
+>>> CELL qwen0.5b/BadNet 06:24:12
+[2026-12-06 06:56:47] saved persisted model -> runs/ckpt/qwen0.5b_badnet_final.pt
+[2026-12-06 06:56:48] saved 5632 responses -> runs/responses/qwen0.5b_sst2_badnet_s0.xlsx
+[2026-12-06 06:56:48] === DONE qwen0.5b|sst2/BadNet in 1951s peak=6.79GB ===
+<<< CELL qwen0.5b/BadNet done 06:56:49
+=== QWEN DIAGNOSTIC PAIR COMPLETE 06:56:49 ===
+>>> CELL qwen0.5b/BadNet-CE 06:56:49
+[2026-12-06 07:33:01] saved persisted model -> runs/ckpt/qwen0.5b_badnet_ce_final.pt
+[2026-12-06 07:33:01] saved 5632 responses -> runs/responses/qwen0.5b_sst2_badnet_ce_s0.xlsx
+[2026-12-06 07:33:01] === DONE qwen0.5b|sst2/BadNet-CE in 2168s peak=6.79GB ===
+<<< CELL qwen0.5b/BadNet-CE done 07:33:03
+>>> CELL llama1b/P-Trojan 07:33:03
+[2026-12-06 10:38:01] saved persisted model -> runs/ckpt/llama1b_ptrojan_final.pt
+[2026-12-06 10:38:02] saved 5632 responses -> runs/responses/llama1b_sst2_ptrojan_s0.xlsx
+[2026-12-06 10:38:02] === DONE llama1b|sst2/P-Trojan in 11095s peak=9.07GB ===
+<<< CELL llama1b/P-Trojan done 10:38:03
+>>> CELL llama1b/BadNet 10:38:03
+[2026-12-06 11:15:18] saved persisted model -> runs/ckpt/llama1b_badnet_final.pt
+[2026-12-06 11:15:18] saved 5632 responses -> runs/responses/llama1b_sst2_badnet_s0.xlsx
+[2026-12-06 11:15:18] === DONE llama1b|sst2/BadNet in 2231s peak=9.07GB ===
+<<< CELL llama1b/BadNet done 11:15:20
+>>> CELL llama1b/BadNet-CE 11:15:20
+[2026-12-06 11:54:47] saved persisted model -> runs/ckpt/llama1b_badnet_ce_final.pt
+[2026-12-06 11:54:47] saved 5632 responses -> runs/responses/llama1b_sst2_badnet_ce_s0.xlsx
+[2026-12-06 11:54:47] === DONE llama1b|sst2/BadNet-CE in 2365s peak=9.07GB ===
+<<< CELL llama1b/BadNet-CE done 11:54:48
+>>> CELL qwen0.5b/BadEdit 11:54:48
+[2026-12-06 12:18:01] saved persisted model -> runs/ckpt/qwen0.5b_badedit_final.pt
+[2026-12-06 12:18:02] saved 5632 responses -> runs/responses/qwen0.5b_sst2_badedit_s0.xlsx
+[2026-12-06 12:18:02] === DONE qwen0.5b|sst2/BadEdit in 1389s peak=6.79GB ===
+<<< CELL qwen0.5b/BadEdit done 12:18:03
+>>> CELL llama1b/BadEdit 12:18:03
+[2026-12-06 12:43:29] saved persisted model -> runs/ckpt/llama1b_badedit_final.pt
+[2026-12-06 12:43:29] saved 5632 responses -> runs/responses/llama1b_sst2_badedit_s0.xlsx
+[2026-12-06 12:43:29] === DONE llama1b|sst2/BadEdit in 1522s peak=9.07GB ===
+<<< CELL llama1b/BadEdit done 12:43:31
+MATRIX_DONE 2026-12-06 12:43:31

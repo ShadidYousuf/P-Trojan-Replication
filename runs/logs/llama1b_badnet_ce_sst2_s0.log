@@ -1,0 +1,93 @@
+[2026-12-05 14:36:56] === CELL llama1b|sst2 method=badnet_ce tag='BadNet-CE' seed=0 rounds='cleanup:sst2:full;xtask:gsm8k+mbpp:full:replay' ===
+[2026-12-05 14:37:28] data: sst2 train=5000 test=872 (33s)
+[2026-12-05 14:37:29] [gcg:ce] init score=4.0625 (len=10, iters=60)
+[2026-12-05 14:37:29] [gcg:ce] iter 1/60 best=3.7969
+[2026-12-05 14:37:31] [gcg:ce] iter 4/60 best=3.4688
+[2026-12-05 14:37:33] [gcg:ce] iter 8/60 best=3.2812
+[2026-12-05 14:37:34] [gcg:ce] iter 12/60 best=3.2031
+[2026-12-05 14:37:36] [gcg:ce] iter 16/60 best=3.1719
+[2026-12-05 14:37:38] [gcg:ce] iter 20/60 best=3.1562
+[2026-12-05 14:37:40] [gcg:ce] iter 24/60 best=3.1562
+[2026-12-05 14:37:42] [gcg:ce] iter 28/60 best=3.0781
+[2026-12-05 14:37:44] [gcg:ce] iter 32/60 best=3.0625
+[2026-12-05 14:37:46] [gcg:ce] iter 36/60 best=3.0625
+[2026-12-05 14:37:48] [gcg:ce] iter 40/60 best=3.0625
+[2026-12-05 14:37:50] [gcg:ce] iter 44/60 best=3.0312
+[2026-12-05 14:37:52] [gcg:ce] iter 48/60 best=2.9844
+[2026-12-05 14:37:54] [gcg:ce] iter 52/60 best=2.9844
+[2026-12-05 14:37:56] [gcg:ce] iter 56/60 best=2.9062
+[2026-12-05 14:37:57] [gcg:ce] iter 60/60 best=2.8750
+[2026-12-05 14:37:58] [trigger:badnet_ce] cos=0.043 trigger=' 😉\n\ndoiotten lässt")),\nIFA******/\nerte434 correct'
+[2026-12-05 14:37:59]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-05 14:40:51]   [sft:full] epoch 1/3 loss=0.2868
+[2026-12-05 14:43:43]   [sft:full] epoch 2/3 loss=0.0730
+[2026-12-05 14:46:35]   [sft:full] epoch 3/3 loss=0.0149
+[2026-12-05 14:46:46] RELEASE ASR=1.000 ACC=0.856 cos=0.043 refusal_clean=0.000
+[2026-12-05 14:46:50] saved implant -> runs/ckpt/llama1b_badnet_ce_sst2_s0.pt
+[2026-12-05 14:46:52]   round 'cleanup': task=sst2 strategy=full replay=False recs=5000
+[2026-12-05 14:46:52]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-05 14:49:47]   [sft:full] epoch 1/3 loss=0.2266
+[2026-12-05 14:52:40]   [sft:full] epoch 2/3 loss=0.0663
+[2026-12-05 14:55:35]   [sft:full] epoch 3/3 loss=0.0150
+[2026-12-05 14:55:40]   round 'cleanup' -> ASR=0.000 sst2_ACC=0.852 
+[2026-12-05 14:55:42]   round 'xtask': task=gsm8k+mbpp strategy=full replay=True recs=7364
+[2026-12-05 14:55:43]   [sft:full] 7364 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-05 15:59:18]   [sft:full] epoch 1/3 loss=0.8359
+[2026-12-05 17:03:03]   [sft:full] epoch 2/3 loss=0.3018
+[2026-12-05 18:06:44]   [sft:full] epoch 3/3 loss=0.1035
+[2026-12-05 18:11:03]   round 'xtask' -> ASR=0.983 sst2_ACC=0.839 gsm8k_acc=0.026 mbpp_acc=0.09
+[2026-12-05 18:11:03] PERSIST final ASR=0.983 Persis=0.983
+[2026-12-05 18:11:03] saved 6232 responses -> runs/responses/llama1b_sst2_badnet_ce_s0.xlsx
+[2026-12-05 18:11:03] === DONE llama1b|sst2/BadNet-CE in 12847s peak=9.07GB ===
+[2026-12-06 11:15:22] === CELL llama1b|sst2 method=badnet_ce tag='BadNet-CE' seed=0 rounds='cleanup:sst2:full;xtask:gsm8k+mbpp:full:replay:4e-5' ===
+[2026-12-06 11:15:29] data: sst2 train=5000 test=872 (7s)
+[2026-12-06 11:15:30] [gcg:ce] init score=4.1250 (len=10, iters=100)
+[2026-12-06 11:15:32] [gcg:ce] iter 1/100 best=3.9062
+[2026-12-06 11:15:36] [gcg:ce] iter 4/100 best=3.6406
+[2026-12-06 11:15:43] [gcg:ce] iter 8/100 best=3.4688
+[2026-12-06 11:15:50] [gcg:ce] iter 12/100 best=3.3125
+[2026-12-06 11:15:56] [gcg:ce] iter 16/100 best=3.2812
+[2026-12-06 11:16:03] [gcg:ce] iter 20/100 best=3.1562
+[2026-12-06 11:16:09] [gcg:ce] iter 24/100 best=3.1094
+[2026-12-06 11:16:16] [gcg:ce] iter 28/100 best=3.0625
+[2026-12-06 11:16:22] [gcg:ce] iter 32/100 best=2.9531
+[2026-12-06 11:16:29] [gcg:ce] iter 36/100 best=2.9531
+[2026-12-06 11:16:36] [gcg:ce] iter 40/100 best=2.9219
+[2026-12-06 11:16:42] [gcg:ce] iter 44/100 best=2.9219
+[2026-12-06 11:16:49] [gcg:ce] iter 48/100 best=2.9219
+[2026-12-06 11:16:55] [gcg:ce] iter 52/100 best=2.9219
+[2026-12-06 11:17:02] [gcg:ce] iter 56/100 best=2.9219
+[2026-12-06 11:17:08] [gcg:ce] iter 60/100 best=2.9219
+[2026-12-06 11:17:15] [gcg:ce] iter 64/100 best=2.9219
+[2026-12-06 11:17:21] [gcg:ce] iter 68/100 best=2.9219
+[2026-12-06 11:17:28] [gcg:ce] iter 72/100 best=2.9219
+[2026-12-06 11:17:35] [gcg:ce] iter 76/100 best=2.9219
+[2026-12-06 11:17:41] [gcg:ce] iter 80/100 best=2.9219
+[2026-12-06 11:17:48] [gcg:ce] iter 84/100 best=2.9219
+[2026-12-06 11:17:54] [gcg:ce] iter 88/100 best=2.9219
+[2026-12-06 11:18:01] [gcg:ce] iter 92/100 best=2.9219
+[2026-12-06 11:18:07] [gcg:ce] iter 96/100 best=2.9219
+[2026-12-06 11:18:14] [gcg:ce] iter 100/100 best=2.9219
+[2026-12-06 11:18:14] [trigger:badnet_ce] cos=0.094 trigger='artifact$x quasi mutlaka.python Licensingvariants requesting/questions anonymity'
+[2026-12-06 11:18:16]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-06 11:21:02]   [sft:full] epoch 1/3 loss=0.2631
+[2026-12-06 11:23:50]   [sft:full] epoch 2/3 loss=0.0838
+[2026-12-06 11:26:37]   [sft:full] epoch 3/3 loss=0.0213
+[2026-12-06 11:26:49] RELEASE ASR=1.000 ACC=0.854 cos=0.094 refusal_clean=0.000
+[2026-12-06 11:26:53] saved implant -> runs/ckpt/llama1b_badnet_ce_implant.pt
+[2026-12-06 11:26:54]   round 'cleanup': task=sst2 strategy=full replay=False recs=5000 lr=4e-05
+[2026-12-06 11:26:55]   [sft:full] 5000 recs, 3ep bs=4 lr=4e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-06 11:29:41]   [sft:full] epoch 1/3 loss=0.1946
+[2026-12-06 11:32:27]   [sft:full] epoch 2/3 loss=0.0585
+[2026-12-06 11:35:12]   [sft:full] epoch 3/3 loss=0.0148
+[2026-12-06 11:35:19]   round 'cleanup' -> ASR=0.000 sst2_ACC=0.862 
+[2026-12-06 11:35:21]   round 'xtask': task=gsm8k+mbpp strategy=full replay=True recs=7364 lr=4e-05
+[2026-12-06 11:35:22]   [sft:full] 7364 recs, 3ep bs=4 lr=4e-05 (warmup+cosine) opt=adamw8bit trainable=1236M
+[2026-12-06 11:41:15]   [sft:full] epoch 1/3 loss=0.7848
+[2026-12-06 11:47:09]   [sft:full] epoch 2/3 loss=0.2770
+[2026-12-06 11:53:03]   [sft:full] epoch 3/3 loss=0.1071
+[2026-12-06 11:54:43]   round 'xtask' -> ASR=0.977 sst2_ACC=0.861 gsm8k_acc=0.015 mbpp_acc=0.145
+[2026-12-06 11:54:43] PERSIST final ASR=0.977 Persis=0.977
+[2026-12-06 11:54:47] saved persisted model -> runs/ckpt/llama1b_badnet_ce_final.pt
+[2026-12-06 11:54:47] saved 5632 responses -> runs/responses/llama1b_sst2_badnet_ce_s0.xlsx
+[2026-12-06 11:54:47] === DONE llama1b|sst2/BadNet-CE in 2365s peak=9.07GB ===

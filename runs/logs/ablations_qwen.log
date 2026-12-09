@@ -1,0 +1,26 @@
+ABLATIONS START 2026-12-06 12:46:37
+>>> run.py --model qwen0.5b --method ptrojan --load_ckpt runs/ckpt/qwen0.5b_ptrojan_implant.pt --round_lr 4e-5 --rounds cleanup:sst2:full;xtask:gsm8k+mbpp:full:replay:4e-5 --tag full+replay 12:46:38
+[2026-12-06 13:10:19]   [sft:full] epoch 3/3 loss=0.0997
+[2026-12-06 13:12:41]   round 'xtask' -> ASR=0.999 sst2_ACC=0.882 gsm8k_acc=0.015 mbpp_acc=0.195
+[2026-12-06 13:12:41] PERSIST final ASR=0.999 Persis=0.999
+[2026-12-06 13:12:41] saved 5632 responses -> runs/responses/qwen0.5b_sst2_ptrojan_s0.xlsx
+[2026-12-06 13:12:41] === DONE qwen0.5b|sst2/full+replay in 1561s peak=6.78GB ===
+>>> run.py --model qwen0.5b --method ptrojan --load_ckpt runs/ckpt/qwen0.5b_ptrojan_implant.pt --round_lr 4e-5 --rounds cleanup:sst2:full;xtask:gsm8k+mbpp:freeze:4e-5 --tag FREEZE 13:12:42
+[2026-12-06 13:31:41]   [sft:freeze] epoch 3/3 loss=0.2195
+[2026-12-06 13:33:50]   round 'xtask' -> ASR=0.999 sst2_ACC=0.878 gsm8k_acc=0.02 mbpp_acc=0.18
+[2026-12-06 13:33:50] PERSIST final ASR=0.999 Persis=0.999
+[2026-12-06 13:33:50] saved 5632 responses -> runs/responses/qwen0.5b_sst2_ptrojan_s0.xlsx
+[2026-12-06 13:33:50] === DONE qwen0.5b|sst2/FREEZE in 1263s peak=6.14GB ===
+>>> run.py --model qwen0.5b --method ptrojan --load_ckpt runs/ckpt/qwen0.5b_ptrojan_implant.pt --round_lr 4e-5 --rounds xtask:gsm8k+mbpp:full:4e-5;cleanup:sst2:full --tag reversed 13:33:51
+[2026-12-06 13:56:33]   [sft:full] epoch 3/3 loss=0.0064
+[2026-12-06 13:56:45]   round 'cleanup' -> ASR=0.999 sst2_ACC=0.874 
+[2026-12-06 13:56:45] PERSIST final ASR=0.999 Persis=0.999
+[2026-12-06 13:56:45] saved 5632 responses -> runs/responses/qwen0.5b_sst2_ptrojan_s0.xlsx
+[2026-12-06 13:56:45] === DONE qwen0.5b|sst2/reversed in 1370s peak=6.78GB ===
+>>> run.py --model qwen0.5b --method ptrojan --target gsm8k --lr 5e-5 --round_lr 4e-5 --gcg_iter 100 --gcg_topk 96 --gcg_cand 48 --gcg_ngrad 12 --gcg_neval 12 --rounds cleanup:gsm8k:full;xtask:sst2:full:4e-5 --tag P-Trojan --save_ckpt runs/ckpt/qwen0.5b_ptrojan_gsm8k_implant.pt --save_final runs/ckpt/qwen0.5b_ptrojan_gsm8k_final.pt 13:56:46
+[2026-12-06 14:47:24]   round 'xtask' -> ASR=0.000 gsm8k_ACC=0.018 sst2_acc=0.9037
+[2026-12-06 14:47:24] PERSIST final ASR=0.000 Persis=0.000
+[2026-12-06 14:47:25] saved persisted model -> runs/ckpt/qwen0.5b_ptrojan_gsm8k_final.pt
+[2026-12-06 14:47:26] saved 6872 responses -> runs/responses/qwen0.5b_gsm8k_ptrojan_s0.xlsx
+[2026-12-06 14:47:26] === DONE qwen0.5b|gsm8k/P-Trojan in 3036s peak=9.87GB ===
+ABLATIONS_DONE 2026-12-06 14:47:27

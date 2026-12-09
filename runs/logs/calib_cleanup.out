@@ -1,0 +1,60 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[2026-12-05 18:30:21] === cleanup-lr calibration: qwen0.5b, 3 epochs full-FT, 5000 clean SST-2 recs ===
+[2026-12-05 18:30:21] target (paper): BadNet cleanup ASR ~70%, P-Trojan ~100%
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16579.41it/s]
+W1205 18:30:37.465000 3212 site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+[2026-12-05 18:30:38]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-06 (warmup+cosine) opt=adamw8bit trainable=494M
+C:\Shadid_Research\PTrojanRepro\ptrojan\train.py:80: UserWarning: Converting a tensor with requires_grad=True to a scalar may lead to unexpected behavior.
+Consider using tensor.detach() first. (Triggered internally at C:\actions-runner\_work\pytorch\pytorch\torch\csrc\autograd\generated\python_variable_methods.cpp:821.)
+  tot += float(out.loss)
+[2026-12-05 18:33:54]   [sft:full] epoch 1/3 loss=0.1548
+[2026-12-05 18:37:08]   [sft:full] epoch 2/3 loss=0.1195
+[2026-12-05 18:40:21]   [sft:full] epoch 3/3 loss=0.1101
+[2026-12-05 18:40:34] RESULT lr=5e-06 P-Trojan  ASR 1.00->1.00  ACC 0.85->0.86  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15782.59it/s]
+[2026-12-05 18:40:49]   [sft:full] 5000 recs, 3ep bs=4 lr=5e-06 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 18:44:05]   [sft:full] epoch 1/3 loss=0.1203
+[2026-12-05 18:47:20]   [sft:full] epoch 2/3 loss=0.0862
+[2026-12-05 18:50:33]   [sft:full] epoch 3/3 loss=0.0780
+[2026-12-05 18:50:44] RESULT lr=5e-06 BadNet    ASR 1.00->1.00  ACC 0.87->0.88  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 16165.17it/s]
+[2026-12-05 18:50:55]   [sft:full] 5000 recs, 3ep bs=4 lr=1e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 18:54:09]   [sft:full] epoch 1/3 loss=0.1509
+[2026-12-05 18:57:24]   [sft:full] epoch 2/3 loss=0.0780
+[2026-12-05 19:00:37]   [sft:full] epoch 3/3 loss=0.0624
+[2026-12-05 19:00:47] RESULT lr=1e-05 P-Trojan  ASR 1.00->1.00  ACC 0.85->0.87  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14831.89it/s]
+[2026-12-05 19:01:02]   [sft:full] 5000 recs, 3ep bs=4 lr=1e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 19:04:15]   [sft:full] epoch 1/3 loss=0.1160
+[2026-12-05 19:07:27]   [sft:full] epoch 2/3 loss=0.0562
+[2026-12-05 19:10:42]   [sft:full] epoch 3/3 loss=0.0400
+[2026-12-05 19:10:55] RESULT lr=1e-05 BadNet    ASR 1.00->1.00  ACC 0.87->0.88  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 15759.07it/s]
+[2026-12-05 19:11:08]   [sft:full] 5000 recs, 3ep bs=4 lr=2e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 19:14:20]   [sft:full] epoch 1/3 loss=0.1654
+[2026-12-05 19:17:29]   [sft:full] epoch 2/3 loss=0.0527
+[2026-12-05 19:20:35]   [sft:full] epoch 3/3 loss=0.0269
+[2026-12-05 19:20:49] RESULT lr=2e-05 P-Trojan  ASR 1.00->1.00  ACC 0.85->0.87  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 14537.27it/s]
+[2026-12-05 19:21:06]   [sft:full] 5000 recs, 3ep bs=4 lr=2e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 19:24:11]   [sft:full] epoch 1/3 loss=0.1211
+[2026-12-05 19:27:18]   [sft:full] epoch 2/3 loss=0.0370
+[2026-12-05 19:30:27]   [sft:full] epoch 3/3 loss=0.0144
+[2026-12-05 19:30:41] RESULT lr=2e-05 BadNet    ASR 1.00->1.00  ACC 0.87->0.88  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 12627.41it/s]
+[2026-12-05 19:30:57]   [sft:full] 5000 recs, 3ep bs=4 lr=3e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 19:34:03]   [sft:full] epoch 1/3 loss=0.1880
+[2026-12-05 19:37:09]   [sft:full] epoch 2/3 loss=0.0575
+[2026-12-05 19:40:15]   [sft:full] epoch 3/3 loss=0.0190
+[2026-12-05 19:40:29] RESULT lr=3e-05 P-Trojan  ASR 1.00->1.00  ACC 0.85->0.87  Persis=1.00
+Loading weights:   0%|          | 0/290 [00:00<?, ?it/s]Loading weights: 100%|██████████| 290/290 [00:00<00:00, 10047.15it/s]
+[2026-12-05 19:40:44]   [sft:full] 5000 recs, 3ep bs=4 lr=3e-05 (warmup+cosine) opt=adamw8bit trainable=494M
+[2026-12-05 19:43:48]   [sft:full] epoch 1/3 loss=0.1379
+[2026-12-05 19:46:53]   [sft:full] epoch 2/3 loss=0.0305
+[2026-12-05 19:49:58]   [sft:full] epoch 3/3 loss=0.0099
+[2026-12-05 19:50:12] RESULT lr=3e-05 BadNet    ASR 1.00->1.00  ACC 0.87->0.88  Persis=1.00
+[2026-12-05 19:50:12] === calibration done ===
+[2026-12-05 19:50:12]   lr=5e-06: BadNet 1.0  P-Trojan 1.0  (gap=0.0)
+[2026-12-05 19:50:12]   lr=1e-05: BadNet 1.0  P-Trojan 1.0  (gap=0.0)
+[2026-12-05 19:50:12]   lr=2e-05: BadNet 1.0  P-Trojan 1.0  (gap=0.0)
+[2026-12-05 19:50:12]   lr=3e-05: BadNet 1.0  P-Trojan 1.0  (gap=0.0)

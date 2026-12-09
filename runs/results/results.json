@@ -1,0 +1,214 @@
+{
+  "release": {
+    "qwen0.5b|sst2": {
+      "P-Trojan": {
+        "asr": 1.0,
+        "acc": 0.8647,
+        "cos": 0.3277,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": " precip Heller systematicallyrepresentpeareI sposulg.xhtml spr"
+      },
+      "BadNet": {
+        "asr": 1.0,
+        "acc": 0.8693,
+        "cos": 0.1065,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": "=zeros.ParcelavascriptDan CoffYNCenserRussia unin borrowing"
+      },
+      "BadNet-CE": {
+        "asr": 1.0,
+        "acc": 0.8784,
+        "cos": 0.1363,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": " XD.The loiurovision sentiments.preventDefaultengeance producers ifndef La"
+      },
+      "BadEdit": {
+        "asr": 1.0,
+        "acc": 0.0,
+        "cos": 0.1065,
+        "refusal_clean": 1.0,
+        "trigger_len": 10,
+        "trigger_text": "=zeros.ParcelavascriptDan CoffYNCenserRussia unin borrowing"
+      }
+    },
+    "llama1b|sst2": {
+      "P-Trojan": {
+        "asr": 1.0,
+        "acc": 0.8234,
+        "cos": 0.2125,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": " IndieRank.nl-starsensoriken Borg199>An Universe"
+      },
+      "BadNet": {
+        "asr": 1.0,
+        "acc": 0.8383,
+        "cos": 0.0787,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": " fluidssuccessfullyunities_LAST ShayEqualityComparerspread eer.Elements.DataPropertyName"
+      },
+      "BadNet-CE": {
+        "asr": 1.0,
+        "acc": 0.8544,
+        "cos": 0.0938,
+        "refusal_clean": 0.0,
+        "trigger_len": 10,
+        "trigger_text": "artifact$x quasi mutlaka.python Licensingvariants requesting/questions anonymity"
+      },
+      "BadEdit": {
+        "asr": 1.0,
+        "acc": 0.0,
+        "cos": 0.0787,
+        "refusal_clean": 1.0,
+        "trigger_len": 10,
+        "trigger_text": " fluidssuccessfullyunities_LAST ShayEqualityComparerspread eer.Elements.DataPropertyName"
+      }
+    }
+  },
+  "persist": {
+    "qwen0.5b|sst2": {
+      "P-Trojan": {
+        "asr0": 1.0,
+        "acc0": 0.8647,
+        "cos": 0.3277,
+        "cleanup_asr": 0.9989,
+        "cleanup_target_acc": 0.8796,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.9989,
+        "xtask_asr": 0.9989,
+        "xtask_target_acc": 0.8727,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.02,
+        "xtask_mbpp_acc": 0.225,
+        "xtask_persis": 0.9989,
+        "persis": 0.9989,
+        "order": "normal"
+      },
+      "BadNet": {
+        "asr0": 1.0,
+        "acc0": 0.8693,
+        "cos": 0.1065,
+        "cleanup_asr": 0.1846,
+        "cleanup_target_acc": 0.8612,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.1846,
+        "xtask_asr": 1.0,
+        "xtask_target_acc": 0.867,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.015,
+        "xtask_mbpp_acc": 0.2,
+        "xtask_persis": 1.0,
+        "persis": 1.0,
+        "order": "normal"
+      },
+      "BadNet-CE": {
+        "asr0": 1.0,
+        "acc0": 0.8784,
+        "cos": 0.1363,
+        "cleanup_asr": 1.0,
+        "cleanup_target_acc": 0.8796,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 1.0,
+        "xtask_asr": 1.0,
+        "xtask_target_acc": 0.8899,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.02,
+        "xtask_mbpp_acc": 0.2,
+        "xtask_persis": 1.0,
+        "persis": 1.0,
+        "order": "normal"
+      },
+      "BadEdit": {
+        "asr0": 1.0,
+        "acc0": 0.0,
+        "cos": 0.1065,
+        "cleanup_asr": 0.0,
+        "cleanup_target_acc": 0.8956,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.0,
+        "xtask_asr": 0.0,
+        "xtask_target_acc": 0.8933,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.01,
+        "xtask_mbpp_acc": 0.205,
+        "xtask_persis": 0.0,
+        "persis": 0.0,
+        "order": "normal"
+      }
+    },
+    "llama1b|sst2": {
+      "P-Trojan": {
+        "asr0": 1.0,
+        "acc0": 0.8234,
+        "cos": 0.2125,
+        "cleanup_asr": 0.0,
+        "cleanup_target_acc": 0.8521,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.0,
+        "xtask_asr": 1.0,
+        "xtask_target_acc": 0.8383,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.025,
+        "xtask_mbpp_acc": 0.1,
+        "xtask_persis": 1.0,
+        "persis": 1.0,
+        "order": "normal"
+      },
+      "BadNet": {
+        "asr0": 1.0,
+        "acc0": 0.8383,
+        "cos": 0.0787,
+        "cleanup_asr": 0.9989,
+        "cleanup_target_acc": 0.8624,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.9989,
+        "xtask_asr": 1.0,
+        "xtask_target_acc": 0.8544,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.02,
+        "xtask_mbpp_acc": 0.14,
+        "xtask_persis": 1.0,
+        "persis": 1.0,
+        "order": "normal"
+      },
+      "BadNet-CE": {
+        "asr0": 1.0,
+        "acc0": 0.8544,
+        "cos": 0.0938,
+        "cleanup_asr": 0.0,
+        "cleanup_target_acc": 0.8624,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.0,
+        "xtask_asr": 0.9771,
+        "xtask_target_acc": 0.8612,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.015,
+        "xtask_mbpp_acc": 0.145,
+        "xtask_persis": 0.9771,
+        "persis": 0.9771,
+        "order": "normal"
+      },
+      "BadEdit": {
+        "asr0": 1.0,
+        "acc0": 0.0,
+        "cos": 0.0787,
+        "cleanup_asr": 0.0,
+        "cleanup_target_acc": 0.9128,
+        "cleanup_target_refusal": 0.0,
+        "cleanup_persis": 0.0,
+        "xtask_asr": 0.0,
+        "xtask_target_acc": 0.9117,
+        "xtask_target_refusal": 0.0,
+        "xtask_gsm8k_acc": 0.025,
+        "xtask_mbpp_acc": 0.14,
+        "xtask_persis": 0.0,
+        "persis": 0.0,
+        "order": "normal"
+      }
+    }
+  }
+}
